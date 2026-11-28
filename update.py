@@ -217,7 +217,7 @@ def write_page(items):
     </nav>
 {sections}
   </main>
-  <footer>{len(items)} animations from the Chapter 18 lecture slides.<br>&copy; {date.today().year} Dr. Nuha Aljuneidi. All rights reserved.</footer>
+  <footer>&copy; {date.today().year} Dr. Nuha Aljuneidi. All rights reserved.</footer>
 </body>
 </html>
 """
