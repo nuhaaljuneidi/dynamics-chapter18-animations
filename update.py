@@ -27,7 +27,7 @@ from datetime import date
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-DEFAULT_DECK = HERE.parent.parent / "PPT" / "Dynamics_Chap18_PlanarDynamicsOfRigidBodies.pptx"
+DEFAULT_DECK = HERE.parent.parent / "PPT" / "Dynamics_Chap18_PlanarDynamicsOfRigidBodies_Short.pptx"
 GIF_DIR = HERE / "gifs"
 GA_ID = "G-M3V744VBMY"  # same Google Analytics property as the other teaching tools
 PAGE_TITLE = "Dynamics Chapter 18: Planar Dynamics of Rigid Bodies – Animations"
